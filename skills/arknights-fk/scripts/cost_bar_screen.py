@@ -7,9 +7,12 @@ the bar length tells the tick within the current cost point (0-29).
   python -I cost_bar_screen.py --sample 3       -> distinct widths seen in 3 s (calibration while running)
   python -I cost_bar_screen.py --calib out.png  -> save the searched crop
 
-The phase estimate uses --px-per-tick (default 5.33, measured on a 1755 px wide
-Google Play Games window on a 2160x3840 screen). Re-calibrate with --sample when
-the window size changes: neighbouring widths differ by multiples of one tick.
+The phase estimate uses --px-per-tick. The default (5.33) is just the value from
+one setup (a ~1755 px wide Google Play Games window on a portrait monitor); the
+window size and aspect ratio differ between setups (monitor orientation, window
+size), so measure it with --sample during battle first: neighbouring widths
+differ by multiples of one tick. The search box is a fixed fraction of the
+window and may need adjusting for other layouts (check with --calib).
 Trust differences between readings more than the absolute phase.
 Needs Pillow and numpy; Windows only.
 """
