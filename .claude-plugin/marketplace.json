@@ -1,0 +1,11 @@
+{
+  "name": "arknights-fk",
+  "owner": { "name": "holmesfems" },
+  "plugins": [
+    {
+      "name": "arknights-fk",
+      "source": "./",
+      "description": "Arknights frame-kill (FK) measurement from recordings and computer-use retiming of skill stops."
+    }
+  ]
+}

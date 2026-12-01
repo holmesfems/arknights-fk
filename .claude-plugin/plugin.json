@@ -1,0 +1,8 @@
+{
+  "name": "arknights-fk",
+  "version": "0.1.0",
+  "description": "Measure Arknights frame-kill (FK) counts from OBS recordings using the cost bar as a game-tick clock, and drive the Google Play Games client with computer use to retime a skill stop to 1FK.",
+  "author": { "name": "holmesfems" },
+  "license": "MIT",
+  "keywords": ["arknights", "frame-kill", "speedrun", "obs", "computer-use"]
+}
